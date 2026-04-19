@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EVILXMODY | Portfolio</title>
+  <meta name="description" content="Modern animated personal portfolio landing page.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <div class="page-glow glow-left"></div>
+  <div class="page-glow glow-right"></div>
+  <div class="cursor-light"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home">EvilxMody</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="site-nav" id="siteNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-media reveal" data-reveal="left">
+        <div class="portrait-shell" id="portraitShell">
+          <div class="portrait-ring"></div>
+          <img src="assets/circle_photo.png" alt="EvilxMody portrait" class="hero-portrait">
+        </div>
+      </div>
+
+      <div class="hero-copy reveal" data-reveal="right">
+        <p class="eyebrow">Creative Frontend Portfolio</p>
+        <h1>
+          Hi, It's <span class="accent">EvilxMody</span><br>
+          I'm a <span class="typing-accent" id="typingText"></span><span class="typing-caret"></span>
+        </h1>
+        <p class="hero-text">
+          Hello I'm a passionate video editor, and web developer. With over 2 years of experience in the industry, I've had the pleasure of working on a wide range of projects, from marketing campaigns to social media content creation.  websites that leave a lasting impre . Let's collaborate and create something amazing together!
+        </p>  
+
+        <div class="social-list">
+          <a href="https://www.linkedin.com/in/evilx-mody-3045ab404/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <img src="assets/link.png" alt="LinkedIn icon">
+          </a>
+          <a href="https://github.com/evilxmody" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <span class="social-abbr" aria-hidden="true">GH</span>
+          </a>
+          <a href="https://www.tiktok.com/@evilxmody0?lang=en" target="_blank" rel="noreferrer" aria-label="TikTok">
+            <span class="social-abbr" aria-hidden="true">TT</span>
+          </a>
+          <a href="https://www.instagram.com/evilxmody/" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <img src="assets/insta.png" alt="Instagram icon">
+          </a>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">CONTACT Me</a>
+          <a href="#experience" class="btn btn-secondary">View work</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>2+</strong>
+            <span>  2 YARS CREATING VIDEOS </span>
+          </div>
+          <div>
+            <strong>166</strong>
+            <span>Projects Delivered</span>
+          </div>
+          <div>
+            <strong>99%</strong>
+            <span>Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading reveal" data-reveal="up">
+        <p class="section-kicker">Services</p>
+        <h2>What I can build for you</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="info-card reveal" data-reveal="up">
+          <span class="card-index">01</span>
+          <h3>VIDEO CREARTING</h3>
+          <p>CREATING VIDEOS QUALITY 4K & CREATIVE IDEAS & PROFESSIONAL PHOTOS IN COLOR GRADING Delivery on time and good service .</p>
+        </article>
+        <article class="info-card reveal" data-reveal="up">
+          <span class="card-index">02</span>
+          <h3>PHOTO EDITING / GOD CREAYIVE SHOTOS </h3>
+          <p>PROFISSIONAL IDEAS FOR YOUR PHOTOS/ IF YOU Blogger OR Influencer ACTUALLY WE WILL GREAT JOB.</p>
+        </article>
+        <article class="info-card reveal" data-reveal="up">
+          <span class="card-index">03</span>
+          <h3>WEB DEVELOPMENT /</h3>
+          <p>Building responsive and accessible websites with modern web technologies & IF YOU NEED GREAT WEBSITES FOR YOUR BUSINESS CLICK CONTACT ME NOW!.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading reveal" data-reveal="up">
+        <p class="section-kicker">Projects</p>
+        <h2>Featured projects and prices</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card reveal" data-reveal="up">
+          <span class="project-tag">Project 01</span>
+          <h3>Video Editing Package</h3>
+          <p>Professional editing for reels, YouTube videos, and social media content with smooth cuts and color work 4k quality No LOST QUALITY in social media.</p>
+          <div class="project-meta">
+            <strong class="project-price">$15</strong>
+            <a href="#contact" class="project-link">Contact</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-reveal="up">
+          <span class="project-tag">Project 02</span>
+          <h3>Photo Editing Package</h3>
+          <p>Creative retouching, clean skin work, color correction, and polished edits for personal or brand photos.</p>
+          <div class="project-meta">
+            <strong class="project-price">$10</strong>
+            <a href="#contact" class="project-link">Contact</a>
+          </div>
+        </article>
+        <article class="project-card reveal" data-reveal="up">
+          <span class="project-tag">Project 03</span>
+          <h3> Websites</h3>
+          <p>Responsive portfolio website with a modern layout, clean motion, and your links, content, and contact details.</p>
+          <div class="project-meta">
+            <strong class="project-price">$20
+            </strong>
+            <a href="#contact" class="project-link">Contact</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section" id="skills">
+      <div class="section-heading reveal" data-reveal="left">
+        <p class="section-kicker">Skills</p>
+        <h2>Tools and technologies</h2>
+      </div>
+      <div class="skills-panel reveal" data-reveal="right">
+        <div class="skill-row">
+          <span>VIDEO EDITING / Animation</span>
+          <div class="skill-bar"><i style="width: 95%"></i></div>
+          <strong>95%</strong>
+        </div>
+        <div class="skill-row">
+          <span>PHOTO EDITING </span>
+          <div class="skill-bar"><i style="width: 92%"></i></div>
+          <strong>92%</strong>
+        </div>
+        <div class="skill-row">
+          <span>WEB DEVELOPMENT</span>
+          <div class="skill-bar"><i style="width: 88%"></i></div>
+          <strong>88%</strong>
+        </div>
+        <div class="skill-row">
+          <span>CONTETNT CREATOR</span>
+          <div class="skill-bar"><i style="width: 84%"></i></div>
+          <strong>84%</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="education">
+      <div class="section-heading reveal" data-reveal="up">
+        <p class="section-kicker">Education</p>
+        <h2>Learning and growth path</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card reveal" data-reveal="left">
+          <span class="timeline-year">2020 - 2024</span>
+          <h3>Beginning of editing</h3>
+          <p>Focused on video editing and social media content creation.</p>
+        </article>
+        <article class="timeline-card reveal" data-reveal="right">
+          <span class="timeline-year">2024 - 2025</span>
+          <h3>Delving into editing</h3>
+          <p>learned advanced video editing techniques and motion design principles & color grading.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="experience">
+      <div class="section-heading reveal" data-reveal="up">
+        <p class="section-kicker">Experience</p>
+        <h2>Recent work highlights</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card reveal" data-reveal="left">
+          <span class="timeline-year">2025</span>
+          <h3>video editing and motion design for marketing</h3>
+          <p>editing many video projects for marketing campaigns and social media & professional audio editing PROFESSIONAL COLOR GRADING.</p>
+        </article>
+        <article class="timeline-card reveal" data-reveal="right">
+          <span class="timeline-year">2026</span>
+          <h3>Freelance Web Designer</h3>
+          <p>START LEARNING WEB DESIGN AND DEVELOPMENT & ALREADY HAVE SOME EXPERIENCE IN IT. & I MADE SOME WEBSITE FOR DIFFERENT CLIENTS.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal" data-reveal="up">
+        <p class="section-kicker">Contact</p>
+        <h2>Let's build something impressive</h2>
+        <p>
+          LETS GO BULD YOUR DREAM PROJECT TOGETHER!, I'm here to help You for video editing and filmamaker & Photo editing and motion design for marketing, and also Freelance Web Designer, so if you have any project in mind or you want to work with me just contact me by clicking the button below
+        </p>
+        <a href="https://www.linkin1.com/evilxmody0" class="btn btn-primary">contact me</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="portfolio.js"></script>
+</body>
+</html>
